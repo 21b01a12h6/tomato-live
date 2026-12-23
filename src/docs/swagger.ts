@@ -12,6 +12,10 @@ const swaggerDocument = {
     },
     servers: [
         {
+            url: "https://tomato-live-d1xy.onrender.com",
+            description: "Production server (Render)"
+        },
+        {
             url: "http://localhost:5000",
             description: "Local development server"
         }
